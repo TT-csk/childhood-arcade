@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "2.1.0",
-  "tag": "v2.1.0",
+  "version": "2.2.0",
+  "tag": "v2.2.0",
   "transport": "provider",
   "apk": {
-    "filename": "childhood-arcade-2.1.0-arm32.apk",
-    "sha256": "32d0d111d1fba45dbf51d33d658a4eff00674e50af28533469e58dfcdbc57249",
-    "bytes": 84518740
+    "filename": "childhood-arcade-2.2.0-arm32.apk",
+    "sha256": "349a5df133678aafec9afbd7896d2d74c2a10beeb7cea5e9870e88afdb265d1e",
+    "bytes": 102086187
   },
   "game_pack": {
     "filename": "childhood-arcade-games-1.0.0.zip",
@@ -17,14 +17,14 @@
   "repository": "TT-csk/childhood-arcade",
   "minApi": 21,
   "apk32": {
-    "filename": "childhood-arcade-2.1.0-arm32.apk",
-    "sha256": "32d0d111d1fba45dbf51d33d658a4eff00674e50af28533469e58dfcdbc57249",
-    "bytes": 84518740
+    "filename": "childhood-arcade-2.2.0-arm32.apk",
+    "sha256": "349a5df133678aafec9afbd7896d2d74c2a10beeb7cea5e9870e88afdb265d1e",
+    "bytes": 102086187
   },
   "apk64": {
-    "filename": "childhood-arcade-2.1.0-arm64.apk",
-    "sha256": "200c46ee4374616ed1246d0a6c808b9e6f01a66b3e4f9620650452be9dbcc5df",
-    "bytes": 92297022
+    "filename": "childhood-arcade-2.2.0-arm64.apk",
+    "sha256": "937faeb7ca608b8c7a62ecce0879ae5ce4f954d5bef5ee437628964503506117",
+    "bytes": 110159377
   },
   "game_pack_v2": {
     "filename": "childhood-arcade-games-2.0.0.zip",
@@ -32,7 +32,7 @@
     "bytes": 401816775,
     "tag": "v2.0.0"
   },
-  "versionCode": 222,
+  "versionCode": 230,
   "channels": {
     "resources": {
       "schema": 1,
@@ -47,5 +47,16 @@
         "沿用 v2.0 游戏资源包，本轮更新大厅手柄和U盘导入功能"
       ]
     }
-  }
+  },
+  "changes": [
+    "暂停菜单新增离线金手指：支持红白机、街机、GBA、MD、SFC，匹配当前游戏版本后按需开启；未匹配版本可正常游玩",
+    "统一导入游戏：自动扫描U盘多层目录，ZIP优先显示，支持普通合集、嵌套ZIP及散装游戏文件",
+    "按当前支持格式识别游戏，不限制来源或预设名单；支持编辑名称、封面、分类和查看占用",
+    "只显示已安装游戏，支持单个/批量删除并默认保留存档",
+    "保留原有内置红白机，老用户覆盖升级无需补装；内置卡片可移除和恢复，导入资源可删除腾空间",
+    "画面与声音新增画质滤镜：可选原始画面或xBRZ圆滑画面，默认原始并记住选择；保留等比显示和黑边，移除游戏右上角暂停浮钮",
+    "设备可设为仅控制大厅，不占玩家；首次引导可单手柄完成，测试页长按START4秒返回",
+    "启动不自动联网检查，手动检查在后台运行",
+    "首页自动焦点优先定位游戏卡片，避免焦点恢复或丢失后误选搜索；保留主动搜索操作"
+  ]
 }
