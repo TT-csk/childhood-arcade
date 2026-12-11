@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "2.2.0",
-  "tag": "v2.2.0",
+  "version": "2.3.0",
+  "tag": "v2.3.0",
   "transport": "provider",
   "apk": {
-    "filename": "childhood-arcade-2.2.0-arm32.apk",
-    "sha256": "349a5df133678aafec9afbd7896d2d74c2a10beeb7cea5e9870e88afdb265d1e",
-    "bytes": 102086187
+    "filename": "childhood-arcade-2.3.0-arm32.apk",
+    "sha256": "a8cf5ebf8e2e52d7b4bb59fa515aeff795d93b7e41c54c93a5bcf8a5e5621a96",
+    "bytes": 119302974
   },
   "game_pack": {
     "filename": "childhood-arcade-games-1.0.0.zip",
@@ -17,14 +17,14 @@
   "repository": "TT-csk/childhood-arcade",
   "minApi": 21,
   "apk32": {
-    "filename": "childhood-arcade-2.2.0-arm32.apk",
-    "sha256": "349a5df133678aafec9afbd7896d2d74c2a10beeb7cea5e9870e88afdb265d1e",
-    "bytes": 102086187
+    "filename": "childhood-arcade-2.3.0-arm32.apk",
+    "sha256": "a8cf5ebf8e2e52d7b4bb59fa515aeff795d93b7e41c54c93a5bcf8a5e5621a96",
+    "bytes": 119302974
   },
   "apk64": {
-    "filename": "childhood-arcade-2.2.0-arm64.apk",
-    "sha256": "937faeb7ca608b8c7a62ecce0879ae5ce4f954d5bef5ee437628964503506117",
-    "bytes": 110159377
+    "filename": "childhood-arcade-2.3.0-arm64.apk",
+    "sha256": "ad26edc986431ac1ab19e34d8b304e3219081587931a1d3ce2766a7f9f405917",
+    "bytes": 129182498
   },
   "game_pack_v2": {
     "filename": "childhood-arcade-games-2.0.0.zip",
@@ -32,31 +32,38 @@
     "bytes": 401816775,
     "tag": "v2.0.0"
   },
-  "versionCode": 230,
+  "versionCode": 240,
   "channels": {
     "resources": {
       "schema": 1,
       "kind": "resources",
       "channel": "stable",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "minApi": 21,
-      "url": "https://github.com/TT-csk/childhood-arcade/releases/download/v2.0.0/childhood-arcade-games-2.0.0.zip",
-      "sha256": "1ae23cc9304cb8659f4b591a3816013625f6902a062aeb4368af4c54d2faa750",
-      "bytes": 401816775,
+      "minHallVersion": "2.0.0",
+      "url": "https://github.com/TT-csk/childhood-arcade/releases/download/v2.3.0/childhood-arcade-games-3.0.0.zip",
+      "sha256": "977d3af5c3544953d5d96fd553195ad432e4144442c02a49366fb964e356a841",
+      "bytes": 319092906,
       "changes": [
-        "沿用 v2.0 游戏资源包，本轮更新大厅手柄和U盘导入功能"
+        "新增及补充72款中文版本：36款新游戏、36款既有游戏补中文版",
+        "资源包可独立导入，已有中文版不重复收录，旧版本和存档保留",
+        "9款新街机需v2.3新核心，其他平台无需因此强制升级大厅"
       ]
     }
   },
   "changes": [
-    "暂停菜单新增离线金手指：支持红白机、街机、GBA、MD、SFC，匹配当前游戏版本后按需开启；未匹配版本可正常游玩",
-    "统一导入游戏：自动扫描U盘多层目录，ZIP优先显示，支持普通合集、嵌套ZIP及散装游戏文件",
-    "按当前支持格式识别游戏，不限制来源或预设名单；支持编辑名称、封面、分类和查看占用",
-    "只显示已安装游戏，支持单个/批量删除并默认保留存档",
-    "保留原有内置红白机，老用户覆盖升级无需补装；内置卡片可移除和恢复，导入资源可删除腾空间",
-    "画面与声音新增画质滤镜：可选原始画面或xBRZ圆滑画面，默认原始并记住选择；保留等比显示和黑边，移除游戏右上角暂停浮钮",
-    "设备可设为仅控制大厅，不占玩家；首次引导可单手柄完成，测试页长按START4秒返回",
-    "启动不自动联网检查，手动检查在后台运行",
-    "首页自动焦点优先定位游戏卡片，避免焦点恢复或丢失后误选搜索；保留主动搜索操作"
-  ]
+    "新增手机虚拟手柄：同一局域网扫码连接，操作大厅与游戏，支持1P至4P分配和多指操作，已适配9个四人及5个三人游戏版本，按具体版本开放",
+    "完整按键与统一设置：双摇杆、肩键、改键、组合键、连发和触屏布局调整",
+    "手机断线释放按键并暂停；原配对链接有效期间支持返回页面重连，连上后确认继续",
+    "保留旧街机核心并新增核心自动匹配，竖屏方向及比例自动适配",
+    "优化名称搜索、拼音首字母、别名、设置导航和详情页默认焦点",
+    "修复A/B对调后的连发映射及大存档备份、恢复和文件选择体验",
+    "需要新街机核心时明确提示升级，其他游戏仍可继续使用"
+  ],
+  "game_pack_v3": {
+    "filename": "childhood-arcade-games-3.0.0.zip",
+    "sha256": "977d3af5c3544953d5d96fd553195ad432e4144442c02a49366fb964e356a841",
+    "bytes": 319092906,
+    "tag": "v2.3.0"
+  }
 }
