@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "appId": "org.childhood.hall",
+  "version": "3.0.38",
+  "code": 338,
+  "minSdk": 21,
+  "changes": [
+    "支持完整、轻量和兼容三种运行模式",
+    "支持 U 盘直玩和手机手柄",
+    "提供五款主题和自定义壁纸"
+  ],
+  "files": {
+    "armeabi-v7a": {
+      "file": "childhood-hall-3.0.38-release-arm32.apk",
+      "bytes": 105610918,
+      "sha256": "1e45f58bd8f0b29a8c9ac773d3c1ebc0d1f4ad432042de240ef22db03a0e0563",
+      "nativeBytes": 223752200
+    },
+    "arm64-v8a": {
+      "file": "childhood-hall-3.0.38-release-arm64.apk",
+      "bytes": 112168588,
+      "sha256": "2746f9e941ab3bb1d353a5716cfa7a61046862a577d78cd1f17ef8f44aa34271",
+      "nativeBytes": 323915992
+    }
+  }
+}
