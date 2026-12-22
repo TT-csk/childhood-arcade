@@ -114,16 +114,24 @@
 
 ## 下载与安装
 
-**先装大厅，再选游戏。** 正式版 3.0.38 适用于 Android 5.0 及以上的 ARM 电视和电视盒子。按电视的 Android 系统架构下载一个 APK。部分 64 位处理器的电视运行的是 32 位系统。
+**3.0.47 更新**　改善大游戏库前几次翻卡、游戏启动和遥控器操作。部分电视没有系统文件选择器时，可以在大厅里浏览已获授权的 U 盘和本地目录。优化手机上传及 LCD、CRT 和圆滑滤镜。
+
+**先装大厅，再选游戏。** 正式版 3.0.47 适用于 Android 5.0 及以上的 ARM 电视和电视盒子。按电视的 Android 系统架构下载一个 APK。部分 64 位处理器的电视运行的是 32 位系统。
 
 | 电视系统 | 下载安装包 |
 | --- | --- |
-| ARM 32 位（armeabi-v7a） | [下载 APK](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/childhood-hall-3.0.38-release-arm32.apk) · 100.72 MiB |
-| ARM 64 位（arm64-v8a） | [下载 APK](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/childhood-hall-3.0.38-release-arm64.apk) · 106.97 MiB |
+| ARM 32 位（armeabi-v7a） | [下载 APK](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.47-347/childhood-hall-3.0.47-release-arm32.apk) · 100.83 MiB |
+| ARM 64 位（arm64-v8a） | [下载 APK](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.47-347/childhood-hall-3.0.47-release-arm64.apk) · 107.08 MiB |
 
 把 APK 复制到 U 盘，插入电视，用电视的文件管理器打开 APK，按系统提示安装。首次打开游戏库为空，选择「添加游戏」即可。
 
+[下载 3.0.47 大厅校验表](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.47-347/SHA256SUMS.txt)
+
 ### 旧版用户升级须知
+
+- **3.0.38 正式版**　先备份重要存档，选择与当前安装版本相同位数的 3.0.47，直接覆盖安装。请勿先卸载。
+- **3.0.46 独立内测版**　与正式版分开保存数据。请先保留内测版，确认重要进度已经备份和恢复。
+- **从 V2.3 升级到 V3.0**　请按下面的说明操作。
 
 建议先安装新版大厅，确认游戏正常运行后，再卸载旧版大厅，释放电视存储空间。
 
@@ -156,7 +164,7 @@
 | Mac · Apple 芯片 | [下载 ZIP](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/TTArcade-Assistant-1.6.0-macOS-arm64.zip) | 解压后打开应用 |
 | Mac · Intel 芯片 | [下载 ZIP](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/TTArcade-Assistant-1.6.0-macOS-x86_64.zip) | 解压后打开应用 |
 
-[资源助手源码](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/TTArcade-Assistant-1.6.0-Source.zip) · [下载文件校验表（SHA-256）](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/SHA256SUMS.txt) · [查看所有历史版本](https://github.com/TT-csk/childhood-arcade/releases)
+[资源助手源码](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/TTArcade-Assistant-1.6.0-Source.zip) · [资源助手 1.6.0 校验表（SHA-256）](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/SHA256SUMS.txt) · [查看所有历史版本](https://github.com/TT-csk/childhood-arcade/releases)
 
 Mac 版尚未通过 Apple 开发者签名及公证，Windows 版没有商业发布者签名。请从可信来源下载并核对文件。
 
