@@ -195,17 +195,17 @@
 
 ## 资源助手
 
-**童年游戏厅资源助手 1.6.0 · Windows / macOS**
+**童年游戏厅资源助手 1.6.1 · Windows / macOS**
 
 下载适合你电脑的版本，打开资源助手，点击「扫描文件夹」开始整理游戏。
 
 | 电脑系统 | 下载 | 打开方式 |
 | --- | --- | --- |
-| Windows x64 | [下载 ZIP](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/TTArcade-Assistant-1.6.0-Windows-x64.zip) | 完整解压，双击「童年游戏厅资源助手.exe」，保留同目录其他文件 |
-| Mac · Apple 芯片 | [下载 ZIP](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/TTArcade-Assistant-1.6.0-macOS-arm64.zip) | 解压后打开应用 |
-| Mac · Intel 芯片 | [下载 ZIP](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/TTArcade-Assistant-1.6.0-macOS-x86_64.zip) | 解压后打开应用 |
+| Windows x64 | [下载 ZIP](https://github.com/TT-csk/childhood-arcade/releases/download/assistant-1.6.1/TTArcade-Assistant-1.6.1-Windows-x64.zip) | 完整解压，双击「童年游戏厅资源助手.exe」，保留同目录其他文件 |
+| Mac · Apple 芯片 | [下载 ZIP](https://github.com/TT-csk/childhood-arcade/releases/download/assistant-1.6.1/TTArcade-Assistant-1.6.1-macOS-arm64.zip) | 解压后打开应用 |
+| Mac · Intel 芯片 | [下载 ZIP](https://github.com/TT-csk/childhood-arcade/releases/download/assistant-1.6.1/TTArcade-Assistant-1.6.1-macOS-x86_64.zip) | 解压后打开应用 |
 
-[资源助手源码](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/TTArcade-Assistant-1.6.0-Source.zip) · [资源助手 1.6.0 校验表（SHA-256）](https://github.com/TT-csk/childhood-arcade/releases/download/hall-3.0.38-338/SHA256SUMS.txt) · [查看所有历史版本](https://github.com/TT-csk/childhood-arcade/releases)
+[资源助手源码](https://github.com/TT-csk/childhood-arcade/releases/download/assistant-1.6.1/TTArcade-Assistant-1.6.1-Source.zip) · [资源助手 1.6.1 校验表（SHA-256）](https://github.com/TT-csk/childhood-arcade/releases/download/assistant-1.6.1/SHA256SUMS.txt) · [查看所有历史版本](https://github.com/TT-csk/childhood-arcade/releases)
 
 Mac 版尚未通过 Apple 开发者签名及公证，Windows 版没有商业发布者签名。请从可信来源下载并核对文件。
 
