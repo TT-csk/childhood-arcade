@@ -2,26 +2,26 @@
   "schema": 1,
   "channel": "stable",
   "appId": "org.childhood.hall",
-  "version": "3.0.47",
-  "code": 347,
+  "version": "3.0.48",
+  "code": 348,
   "minSdk": 21,
   "changes": [
-    "优化大游戏库翻卡和首次启动速度",
-    "改善遥控器、U 盘和本地导入体验",
-    "优化游戏滤镜和手机上传稳定性"
+    "改善手柄重连、双人加入和菜单键设置",
+    "改善手机传输、封面编辑和资源下载续传",
+    "优化游戏画面、流畅度、U 盘识别及退出操作"
   ],
   "files": {
     "armeabi-v7a": {
-      "file": "childhood-hall-3.0.47-release-arm32.apk",
-      "bytes": 105725606,
-      "sha256": "cdce698325680cd97ac42497c6928981c6a7b8a1eb04ae69703f13e51f138605",
-      "nativeBytes": 223753604
+      "file": "childhood-hall-3.0.48-release-arm32.apk",
+      "bytes": 105746157,
+      "sha256": "becc8c0efbaf9343a3f6689a8ff9a3fa1da28d03a28c870b2aed2eb2fd059fc1",
+      "nativeBytes": 223754900
     },
     "arm64-v8a": {
-      "file": "childhood-hall-3.0.47-release-arm64.apk",
-      "bytes": 112279180,
-      "sha256": "e55043c45b8d53bde39f4252422bec2414ea7da278f8ba186e1df6a1711d8165",
-      "nativeBytes": 323917272
+      "file": "childhood-hall-3.0.48-release-arm64.apk",
+      "bytes": 112303827,
+      "sha256": "6e8b558b9278ef6aeaf287c1e580722ed5fea8cbc6d0276ecc17d438f01d5d44",
+      "nativeBytes": 323918456
     }
   }
 }
